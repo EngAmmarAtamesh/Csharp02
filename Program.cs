@@ -18,3 +18,15 @@ class Program
         }
     }
 }
+
+
+int pages = 300;
+
+double number = pages;
+
+Console.WriteLine(number);
+
+
+double price = 49.99;
+
+int x = (int)price;
