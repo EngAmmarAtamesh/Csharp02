@@ -1,10 +1,22 @@
-﻿namespace Assignment
+﻿using System;
+
+class Book
 {
-    internal class Program
+    public string Title;
+    public int Pages;
+}
+
+class Program
+{
+    static void Main()
     {
-        static void Main(string[] args)
-        {
-            Console.WriteLine("Hello, World!");
-        }
+        Book book = new Book();
+
+        book.Title = "C# Programming";
+        book.Pages = 300;
+
+        object obj = book;
+
+        Console.WriteLine(obj);
     }
 }
