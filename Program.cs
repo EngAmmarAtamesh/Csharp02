@@ -50,3 +50,12 @@ class Program
         Console.WriteLine(book1.GetType());
     }
 }
+
+
+int pages = "464";       // Compile-time error
+
+int pages = 464;  // الصح
+
+string text = "464";
+
+int pages = Convert.ToInt32(text);    // أو لو الرقم جاي كنص:
